@@ -1,0 +1,5 @@
+sionna==2.2.1
+torch
+numpy
+matplotlib
+jupyter
